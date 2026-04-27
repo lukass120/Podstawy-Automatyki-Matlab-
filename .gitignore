@@ -1,0 +1,8 @@
+# MATLAB/Simulink cache and generated artifacts
+slprj/
+*.asv
+*.autosave
+
+# OS/editor files
+.DS_Store
+Thumbs.db
